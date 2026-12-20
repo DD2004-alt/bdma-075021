@@ -1,0 +1,454 @@
+{
+  "hourly": [
+    {
+      "_id": {
+        "work": 1,
+        "hour": 17
+      },
+      "observations": 499,
+      "rentals": 262120,
+      "mean": 525.2905811623247
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 18
+      },
+      "observations": 498,
+      "rentals": 245129,
+      "mean": 492.2269076305221
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 8
+      },
+      "observations": 496,
+      "rentals": 236595,
+      "mean": 477.00604838709677
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 19
+      },
+      "observations": 498,
+      "rentals": 173504,
+      "mean": 348.4016064257028
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 16
+      },
+      "observations": 499,
+      "rentals": 146268,
+      "mean": 293.12224448897797
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 7
+      },
+      "observations": 496,
+      "rentals": 144144,
+      "mean": 290.61290322580646
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 20
+      },
+      "observations": 498,
+      "rentals": 124360,
+      "mean": 249.71887550200802
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 9
+      },
+      "observations": 496,
+      "rentals": 119793,
+      "mean": 241.51814516129033
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 15
+      },
+      "observations": 498,
+      "rentals": 100263,
+      "mean": 201.33132530120483
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 12
+      },
+      "observations": 497,
+      "rentals": 99808,
+      "mean": 200.8209255533199
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 13
+      },
+      "observations": 498,
+      "rentals": 98818,
+      "mean": 198.429718875502
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 21
+      },
+      "observations": 498,
+      "rentals": 92771,
+      "mean": 186.2871485943775
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 14
+      },
+      "observations": 498,
+      "rentals": 91419,
+      "mean": 183.5722891566265
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 11
+      },
+      "observations": 496,
+      "rentals": 78482,
+      "mean": 158.2298387096774
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 22
+      },
+      "observations": 498,
+      "rentals": 68918,
+      "mean": 138.38955823293173
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 10
+      },
+      "observations": 496,
+      "rentals": 67142,
+      "mean": 135.36693548387098
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 6
+      },
+      "observations": 496,
+      "rentals": 50840,
+      "mean": 102.5
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 23
+      },
+      "observations": 498,
+      "rentals": 44177,
+      "mean": 88.70883534136546
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 0
+      },
+      "observations": 496,
+      "rentals": 18246,
+      "mean": 36.78629032258065
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 5
+      },
+      "observations": 495,
+      "rentals": 12332,
+      "mean": 24.913131313131313
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 1
+      },
+      "observations": 494,
+      "rentals": 8177,
+      "mean": 16.55263157894737
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 2
+      },
+      "observations": 487,
+      "rentals": 4229,
+      "mean": 8.683778234086242
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 4
+      },
+      "observations": 470,
+      "rentals": 2552,
+      "mean": 5.4297872340425535
+    },
+    {
+      "_id": {
+        "work": 1,
+        "hour": 3
+      },
+      "observations": 470,
+      "rentals": 2323,
+      "mean": 4.9425531914893615
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 13
+      },
+      "observations": 231,
+      "rentals": 86101,
+      "mean": 372.73160173160176
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 12
+      },
+      "observations": 231,
+      "rentals": 84606,
+      "mean": 366.2597402597403
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 14
+      },
+      "observations": 231,
+      "rentals": 84233,
+      "mean": 364.64502164502164
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 15
+      },
+      "observations": 231,
+      "rentals": 82886,
+      "mean": 358.8138528138528
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 16
+      },
+      "observations": 231,
+      "rentals": 81480,
+      "mean": 352.72727272727275
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 17
+      },
+      "observations": 231,
+      "rentals": 74740,
+      "mean": 323.54978354978357
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 11
+      },
+      "observations": 231,
+      "rentals": 72838,
+      "mean": 315.31601731601734
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 18
+      },
+      "observations": 230,
+      "rentals": 64643,
+      "mean": 281.05652173913046
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 10
+      },
+      "observations": 231,
+      "rentals": 59115,
+      "mean": 255.9090909090909
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 19
+      },
+      "observations": 230,
+      "rentals": 53285,
+      "mean": 231.67391304347825
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 20
+      },
+      "observations": 230,
+      "rentals": 40190,
+      "mean": 174.7391304347826
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 9
+      },
+      "observations": 231,
+      "rentals": 39645,
+      "mean": 171.62337662337663
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 21
+      },
+      "observations": 230,
+      "rentals": 32674,
+      "mean": 142.0608695652174
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 22
+      },
+      "observations": 230,
+      "rentals": 26694,
+      "mean": 116.06086956521739
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 8
+      },
+      "observations": 231,
+      "rentals": 24406,
+      "mean": 105.65367965367966
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 0
+      },
+      "observations": 230,
+      "rentals": 20884,
+      "mean": 90.8
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 23
+      },
+      "observations": 230,
+      "rentals": 19764,
+      "mean": 85.9304347826087
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 1
+      },
+      "observations": 230,
+      "rentals": 15987,
+      "mean": 69.50869565217391
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 2
+      },
+      "observations": 228,
+      "rentals": 12123,
+      "mean": 53.171052631578945
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 7
+      },
+      "observations": 231,
+      "rentals": 10027,
+      "mean": 43.40692640692641
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 3
+      },
+      "observations": 227,
+      "rentals": 5851,
+      "mean": 25.77533039647577
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 6
+      },
+      "observations": 229,
+      "rentals": 4292,
+      "mean": 18.74235807860262
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 5
+      },
+      "observations": 222,
+      "rentals": 1929,
+      "mean": 8.68918918918919
+    },
+    {
+      "_id": {
+        "work": 0,
+        "hour": 4
+      },
+      "observations": 227,
+      "rentals": 1876,
+      "mean": 8.26431718061674
+    }
+  ],
+  "daily": [
+    {
+      "_id": {
+        "work": 1
+      },
+      "observations": 500,
+      "rentals": 303285,
+      "mean": 606.57
+    },
+    {
+      "_id": {
+        "work": 0
+      },
+      "observations": 231,
+      "rentals": 316732,
+      "mean": 1371.1341991341992
+    }
+  ]
+}

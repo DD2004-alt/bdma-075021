@@ -1,0 +1,11 @@
+{
+  "days": 731,
+  "hours": 17379,
+  "absent_slots": 165,
+  "total": 3292679,
+  "duplicate_keys": 0,
+  "missing_cells": 0,
+  "unmatched_dates": 0,
+  "daily_discrepancies": 0,
+  "removed": 0
+}

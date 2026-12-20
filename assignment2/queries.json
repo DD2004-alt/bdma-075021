@@ -1,0 +1,61 @@
+{
+  "hourly": {
+    "aggregate": "hourly",
+    "pipeline": [
+      {
+        "$group": {
+          "_id": {
+            "work": "$workingday",
+            "hour": "$hr"
+          },
+          "observations": {
+            "$sum": 1
+          },
+          "rentals": {
+            "$sum": "$cnt"
+          },
+          "mean": {
+            "$avg": "$cnt"
+          }
+        }
+      },
+      {
+        "$sort": {
+          "_id.work": -1,
+          "mean": -1,
+          "_id.hour": 1
+        }
+      }
+    ],
+    "cursor": {}
+  },
+  "daily": {
+    "aggregate": "daily",
+    "pipeline": [
+      {
+        "$group": {
+          "_id": {
+            "work": "$workingday"
+          },
+          "observations": {
+            "$sum": 1
+          },
+          "rentals": {
+            "$sum": "$casual"
+          },
+          "mean": {
+            "$avg": "$casual"
+          }
+        }
+      },
+      {
+        "$sort": {
+          "_id.work": -1,
+          "mean": -1,
+          "_id.hour": 1
+        }
+      }
+    ],
+    "cursor": {}
+  }
+}
