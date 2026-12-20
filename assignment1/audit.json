@@ -1,0 +1,27 @@
+{
+  "raw": {
+    "members": 300,
+    "plans": 3,
+    "terms": 419,
+    "visits": 6341
+  },
+  "actions": {
+    "City standardised": 6,
+    "Age converted": 8,
+    "Missing age retained": 1,
+    "Invalid age set to null": 1,
+    "End date recalculated": 4,
+    "Duplicate visit removed": 5,
+    "Orphan removed": 1,
+    "Outside term removed": 1
+  },
+  "clean": {
+    "members": 300,
+    "plans": 3,
+    "terms": 419,
+    "visits": 6334
+  },
+  "repeat": {
+    "Missing age retained": 2
+  }
+}

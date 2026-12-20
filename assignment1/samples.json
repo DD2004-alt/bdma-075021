@@ -1,0 +1,32 @@
+{
+  "members": {
+    "_id": 1,
+    "profile": {
+      "city": "Delhi",
+      "age": 18
+    }
+  },
+  "plans": {
+    "_id": 1,
+    "days": 30,
+    "fee": 1500
+  },
+  "terms": {
+    "_id": 1,
+    "member": 1,
+    "plan": 2,
+    "start": {
+      "$date": "2026-03-29T00:00:00Z"
+    },
+    "end": {
+      "$date": "2026-06-27T00:00:00Z"
+    }
+  },
+  "visits": {
+    "_id": 1,
+    "term": 1,
+    "day": {
+      "$date": "2026-03-29T00:00:00Z"
+    }
+  }
+}

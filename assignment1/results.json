@@ -1,0 +1,110 @@
+{
+  "Count members": 300,
+  "Count plans": 3,
+  "Count terms": 419,
+  "Count visits": 6334,
+  "Delhi members": [
+    {
+      "_id": 1,
+      "profile": {
+        "age": 18
+      }
+    },
+    {
+      "_id": 8,
+      "profile": {
+        "age": 49
+      }
+    },
+    {
+      "_id": 9,
+      "profile": {
+        "age": 35
+      }
+    },
+    {
+      "_id": 11,
+      "profile": {
+        "age": 33
+      }
+    },
+    {
+      "_id": 13,
+      "profile": {
+        "age": 22
+      }
+    }
+  ],
+  "Fee order": [
+    {
+      "_id": 3,
+      "days": 180,
+      "fee": 6900
+    },
+    {
+      "_id": 2,
+      "days": 90,
+      "fee": 3900
+    },
+    {
+      "_id": 1,
+      "days": 30,
+      "fee": 1500
+    }
+  ],
+  "Active on June 30": 180,
+  "Unreported age": 2,
+  "Plan sales": [
+    {
+      "_id": 1,
+      "sold": 140,
+      "INR": 210000
+    },
+    {
+      "_id": 2,
+      "sold": 142,
+      "INR": 553800
+    },
+    {
+      "_id": 3,
+      "sold": 137,
+      "INR": 945300
+    }
+  ],
+  "Visits by city": [
+    {
+      "_id": "Noida",
+      "visits": 2529
+    },
+    {
+      "_id": "Gurugram",
+      "visits": 2036
+    },
+    {
+      "_id": "Delhi",
+      "visits": 1769
+    }
+  ],
+  "Frequent attendees": [
+    {
+      "_id": 103,
+      "visits": 45
+    },
+    {
+      "_id": 177,
+      "visits": 45
+    },
+    {
+      "_id": 92,
+      "visits": 43
+    },
+    {
+      "_id": 286,
+      "visits": 41
+    },
+    {
+      "_id": 84,
+      "visits": 39
+    }
+  ]
+}

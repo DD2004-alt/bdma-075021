@@ -1,0 +1,173 @@
+{
+  "Count members": {
+    "count": "members",
+    "query": {}
+  },
+  "Count plans": {
+    "count": "plans",
+    "query": {}
+  },
+  "Count terms": {
+    "count": "terms",
+    "query": {}
+  },
+  "Count visits": {
+    "count": "visits",
+    "query": {}
+  },
+  "Delhi members": {
+    "find": "members",
+    "filter": {
+      "profile.city": "Delhi"
+    },
+    "projection": {
+      "profile.age": 1
+    },
+    "sort": {
+      "_id": 1
+    },
+    "limit": 5
+  },
+  "Fee order": {
+    "find": "plans",
+    "filter": {},
+    "sort": {
+      "fee": -1
+    }
+  },
+  "Active on June 30": {
+    "count": "terms",
+    "query": {
+      "start": {
+        "$lte": {
+          "$date": "2026-06-30T00:00:00Z"
+        }
+      },
+      "end": {
+        "$gt": {
+          "$date": "2026-06-30T00:00:00Z"
+        }
+      }
+    }
+  },
+  "Unreported age": {
+    "count": "members",
+    "query": {
+      "profile.age": null
+    }
+  },
+  "Plan sales": {
+    "aggregate": "terms",
+    "pipeline": [
+      {
+        "$lookup": {
+          "from": "plans",
+          "localField": "plan",
+          "foreignField": "_id",
+          "as": "row"
+        }
+      },
+      {
+        "$unwind": "$row"
+      },
+      {
+        "$group": {
+          "_id": "$plan",
+          "sold": {
+            "$sum": 1
+          },
+          "INR": {
+            "$sum": "$row.fee"
+          }
+        }
+      },
+      {
+        "$sort": {
+          "_id": 1
+        }
+      }
+    ],
+    "cursor": {}
+  },
+  "Visits by city": {
+    "aggregate": "visits",
+    "pipeline": [
+      {
+        "$lookup": {
+          "from": "terms",
+          "localField": "term",
+          "foreignField": "_id",
+          "as": "row"
+        }
+      },
+      {
+        "$unwind": "$row"
+      },
+      {
+        "$project": {
+          "member": "$row.member"
+        }
+      },
+      {
+        "$lookup": {
+          "from": "members",
+          "localField": "member",
+          "foreignField": "_id",
+          "as": "row"
+        }
+      },
+      {
+        "$unwind": "$row"
+      },
+      {
+        "$group": {
+          "_id": "$row.profile.city",
+          "visits": {
+            "$sum": 1
+          }
+        }
+      },
+      {
+        "$sort": {
+          "visits": -1,
+          "_id": 1
+        }
+      }
+    ],
+    "cursor": {}
+  },
+  "Frequent attendees": {
+    "aggregate": "visits",
+    "pipeline": [
+      {
+        "$lookup": {
+          "from": "terms",
+          "localField": "term",
+          "foreignField": "_id",
+          "as": "row"
+        }
+      },
+      {
+        "$unwind": "$row"
+      },
+      {
+        "$group": {
+          "_id": "$row.member",
+          "visits": {
+            "$sum": 1
+          }
+        }
+      },
+      {
+        "$sort": {
+          "visits": -1,
+          "_id": 1
+        }
+      },
+      {
+        "$limit": 5
+      }
+    ],
+    "cursor": {}
+  }
+}
