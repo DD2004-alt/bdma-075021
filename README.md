@@ -6,7 +6,7 @@ This repository contains two individual MongoDB assignments. Each folder include
 
 | Assignment | Focus | Report |
 | --- | --- | --- |
-| [1. FitTrack](assignment1/) | Gym membership data modelling and validation | [Detailed report](assignment1/FitTrack_075021.pdf) |
+| [1. FitTrack](assignment1/) | Gym membership data modelling and validation | [One-page report](assignment1/FitTrack_075021.pdf) |
 | [2. Bike sharing demand](assignment2/) | Peak demand and casual rider outreach | [One-page report](assignment2/BikeSharing_075021.pdf) |
 
 ## Assignment 1 · FitTrack
